@@ -402,13 +402,13 @@ export const ActivityDetailsModal: React.FC<ActivityDetailsModalProps> = ({
         {(onEdit || onDelete) && (
           <Box sx={activityDetailsModalStyles.actionButtons}>
             {onEdit && (
-              <Tooltip title={!isAdmin ? 'Only admin can edit the activity' : ''}>
+              <Tooltip title="Edit Activity">
                 <span>
                   <Button
                     variant="contained"
                     startIcon={<EditIcon />}
                     onClick={() => onEdit(activity)}
-                    disabled={actionsDisabled || !isAdmin}
+                    disabled={actionsDisabled}
                     sx={activityDetailsModalStyles.editButton}
                   >
                     Edit

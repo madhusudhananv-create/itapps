@@ -1304,11 +1304,9 @@ export const ManageActivities: React.FC<ManageActivitiesProps> = ({
               !selectedPractice ||
               !canSubmitOrSaveDraft ||
               isSavingDraft ||
-              isSubmitting ||
-              !isAdmin
+              isSubmitting
             }
             sx={styles.saveDraftButton}
-            title={!isAdmin ? 'Only admin can save activities' : ''}
           >
             {isSavingDraft ? 'Saving...' : 'Save as Draft'}
           </Button>
@@ -1320,11 +1318,9 @@ export const ManageActivities: React.FC<ManageActivitiesProps> = ({
               !selectedPractice ||
               !canSubmitOrSaveDraft ||
               isSubmitting ||
-              isSavingDraft ||
-              !isAdmin
+              isSavingDraft
             }
             sx={styles.submitButton}
-            title={!isAdmin ? 'Only admin can submit activities' : ''}
           >
             {isSubmitting ? 'Submitting...' : 'Submit Activities'}
           </Button>
