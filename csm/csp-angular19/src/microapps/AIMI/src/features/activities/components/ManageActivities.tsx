@@ -1029,9 +1029,8 @@ export const ManageActivities: React.FC<ManageActivitiesProps> = ({
               variant="contained"
               startIcon={<AddIcon />}
               onClick={handleAddActivity}
-              disabled={!selectedPractice || isProjectNA || !isAdmin}
+              disabled={!selectedPractice || isProjectNA}
               sx={styles.addButton}
-              title={!isAdmin ? 'Only admin can add activities' : ''}
             >
               Add Activity
             </Button>
@@ -1056,8 +1055,7 @@ export const ManageActivities: React.FC<ManageActivitiesProps> = ({
                 variant="outlined"
                 startIcon={<UploadFileIcon />}
                 onClick={onImportActivities}
-                disabled={!selectedPractice || isProjectNA || !isAdmin}
-                title={!isAdmin ? 'Only admin can import activities' : ''}
+                disabled={!selectedPractice || isProjectNA}
               >
                 Import Excel
               </Button>
@@ -1304,11 +1302,9 @@ export const ManageActivities: React.FC<ManageActivitiesProps> = ({
               !selectedPractice ||
               !canSubmitOrSaveDraft ||
               isSavingDraft ||
-              isSubmitting ||
-              !isAdmin
+              isSubmitting
             }
             sx={styles.saveDraftButton}
-            title={!isAdmin ? 'Only admin can save activities' : ''}
           >
             {isSavingDraft ? 'Saving...' : 'Save as Draft'}
           </Button>
@@ -1320,11 +1316,9 @@ export const ManageActivities: React.FC<ManageActivitiesProps> = ({
               !selectedPractice ||
               !canSubmitOrSaveDraft ||
               isSubmitting ||
-              isSavingDraft ||
-              !isAdmin
+              isSavingDraft
             }
             sx={styles.submitButton}
-            title={!isAdmin ? 'Only admin can submit activities' : ''}
           >
             {isSubmitting ? 'Submitting...' : 'Submit Activities'}
           </Button>
