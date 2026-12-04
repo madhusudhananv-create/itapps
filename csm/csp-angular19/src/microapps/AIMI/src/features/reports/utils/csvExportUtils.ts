@@ -18,3 +18,4 @@ export const downloadCSV = (csvContent: string, filename: string): void => {
     document.body.removeChild(link);
   }
 };
+

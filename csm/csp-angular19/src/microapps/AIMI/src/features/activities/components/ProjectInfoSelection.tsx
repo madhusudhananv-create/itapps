@@ -1688,17 +1688,11 @@ const fyChanged =
             isInfoLoading ||
             !isPeopleUsingAIValid() ||
             !isNACommentsValid() ||
-            !hasUnsavedAIMetrics() ||
-            !isAdmin
+            !hasUnsavedAIMetrics()
           }
           sx={styles.saveButton}
           startIcon={
             isInfoLoading ? <CircularProgress size={16} /> : undefined
-          }
-          title={
-            !isAdmin
-              ? 'Only admin can save Project Information and AI Adoption Metrics'
-              : ''
           }
         >
           {isInfoLoading ? 'Saving...' : 'Save'}
