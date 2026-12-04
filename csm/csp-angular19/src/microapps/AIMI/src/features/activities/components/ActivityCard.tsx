@@ -241,12 +241,12 @@ export const ActivityCard: React.FC<ActivityCardProps> = ({
               </IconButton>
             </Tooltip>
             {onEdit && (
-              <Tooltip title={!isAdmin ? 'Only admin can edit the activity' : 'Edit Activity'}>
+              <Tooltip title="Edit Activity">
                 <span>
                   <IconButton
                     size="small"
                     onClick={() => onEdit(activity)}
-                    disabled={actionsDisabled || !isAdmin}
+                    disabled={actionsDisabled}
                     sx={activityCardStyles.editIconButton}
                     aria-label="Edit Activity"
                   >
